@@ -12,6 +12,9 @@ Tecnologias e recursos utilizados:
 - **[Lombok](https://projectlombok.org/)** para reduzir boilerplate no código  
 - Configuração de **[CORS](https://developer.mozilla.org/pt-BR/docs/Web/HTTP/CORS)** para permissões de acesso  
 
+- FRONT END DO PROJETO => (https://github.com/Sambonha/projetoWeb)
+
+
 ---
 
 ## 🏗️ Organização do Projeto
